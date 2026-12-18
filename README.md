@@ -1,6 +1,16 @@
 # AI Multimodal Poet & Composer 🎵
+
+[![Live Demo on Hugging Face Spaces](https://shields.io🤗%20Hugging%20Face-Live%20Demo-yellow)](https://huggingface.co/spaces/ghost-decipher-007/AI-poet-composer)
+[![Open in GitHub Codespaces](https://shields.io)](https://codespaces.new)
+
+![Python](https://shields.io)
+![Gradio](https://shields.io)
+![Gemini](https://shields.io)
+![License: MIT](https://shields.io)
+
 A Bring-Your-Own-Key (BYOK) Gradio app combining multimodal LLM poetry generation (Gemini &amp; OpenAI) with procedural MIDI-to-WAV music synthesis.
 Users can provide an inspiration image, a text prompt, or both to generate mood-based poetry paired with a custom, procedurally synthesized audio soundtrack.
+
 
  -->Key Features
 
