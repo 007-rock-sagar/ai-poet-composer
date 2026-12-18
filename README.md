@@ -28,7 +28,7 @@ ai-poet-composer/
 └── README.md            # Project documentation
 
 
-🚀 Getting Started
+--> Getting Started
 
 
 Prerequisites
@@ -39,7 +39,7 @@ Prerequisites
 Local Installation (Linux / WSL / macOS)
 
 1. Clone the repository:bash
-git clone https://github.com/YOUR_USERNAME/ai-poet-composer.git
+git clone https://github.com/007-rock-sagar/ai-poet-composer.git
 cd ai-poet-composer
 Use code with caution.
 2. Install system audio dependencies:
@@ -58,7 +58,7 @@ python app.py
 Use code with caution.
 Open the local or public Gradio URL printed in your terminal.
 
-💻 Running in Google Colab
+ -->Running in Google Collab
 
 1. Upload app.py, generator.py, and requirements.txt to your Colab session (or clone your GitHub repo).
 2. Run the following commands in a Colab cell:bash
@@ -68,7 +68,7 @@ Open the local or public Gradio URL printed in your terminal.
 Use code with caution.
 3. Click the generated *.gradio.live link to open the interactive web app.
 
-🧠 How It Works
+--> How It Works
 
 1. Input Encoding: If an image is uploaded, generator.py encodes it into Base64 and attaches it to the chat completion payload alongside the user's theme and selected mood.
 2. Poem Generation: The LLM generates a 4-line poem tailored to the visual context and emotional tone.
@@ -77,7 +77,7 @@ Use code with caution.
 	• Duration: len(word) * 0.25 (clamped between 0.25 and 1.5 quarter lengths) determines note rhythm.
 4. Audio Rendering: music21 exports the stream to soundtrack.mid, and fluidsynth renders it into soundtrack.wav for immediate playback in Gradio.
 
-🔮 Future Improvements
+--> Future Improvements
 
 • [ ] Add support for multi-turn poem revisions using gr.ChatInterface.
 • [ ] Allow users to select custom musical keys, instruments, and tempo (BPM).
